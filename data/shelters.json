@@ -593,6 +593,96 @@
           "source_url": "https://priutiskra.ru/shop/sobaki/businka-5/"
         }
       ]
+    },
+    {
+      "slug": "pushistyi-drug",
+      "name": "Приют «Пушистый друг» — команда «Путь домой»",
+      "tab": "Приют «Пушистый друг»",
+      "type": "муниципальный приют ТиНАО · команда «Путь домой» · 40+ собак",
+      "who": "более 40 собак под опекой команды",
+      "links": [
+        {
+          "label": "Telegram команды «Путь домой»",
+          "url": "https://t.me/wayhome_furryfriend"
+        }
+      ],
+      "pvz": [
+        {
+          "platform": "ozon",
+          "address": "Москва, ул. Лухмановская, 24"
+        },
+        {
+          "platform": "wb",
+          "address": "Москва, ул. Лухмановская, 24"
+        }
+      ],
+      "updated": "2026-12-18",
+      "items": [
+        {
+          "title": "Ем без проблем, консервы для собак с ягнёнком и потрошками, 850 г × 6",
+          "note": "можно любой вкус · цена за 6 банок",
+          "category": "food",
+          "price": 1664,
+          "platform": "ozon",
+          "url": "https://www.ozon.ru/product/3542200697/",
+          "type": "constant"
+        },
+        {
+          "title": "Ем без проблем, консервы для собак с говядиной и печенью, 850 г × 6",
+          "note": "можно любой вкус · цена за 6 банок",
+          "category": "food",
+          "price": 1664,
+          "platform": "ozon",
+          "url": "https://www.ozon.ru/product/3542007314/",
+          "type": "constant"
+        },
+        {
+          "title": "Поводок Magway, прорезиненный, 5 м × 18 мм",
+          "note": "для средних и крупных собак",
+          "category": "other",
+          "price": 1344,
+          "platform": "ozon",
+          "url": "https://www.ozon.ru/product/1625588432/",
+          "type": "constant"
+        }
+      ],
+      "animals": [
+        {
+          "name": "Тоша",
+          "type": "photo",
+          "src": "assets/pushistyi-drug/tosha.webp"
+        },
+        {
+          "name": "Валюша",
+          "type": "photo",
+          "src": "assets/pushistyi-drug/valyusha.webp"
+        },
+        {
+          "name": "Вижас",
+          "type": "photo",
+          "src": "assets/pushistyi-drug/vizhas.webp"
+        },
+        {
+          "name": "Барни",
+          "type": "photo",
+          "src": "assets/pushistyi-drug/barni.webp"
+        },
+        {
+          "name": "Сара",
+          "type": "photo",
+          "src": "assets/pushistyi-drug/sara.webp"
+        },
+        {
+          "name": "Клаус",
+          "type": "photo",
+          "src": "assets/pushistyi-drug/klaus.webp"
+        },
+        {
+          "name": "Алиса",
+          "type": "photo",
+          "src": "assets/pushistyi-drug/alisa.webp"
+        }
+      ]
     }
   ]
 }
