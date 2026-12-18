@@ -260,11 +260,13 @@ function goToFolder(el) {
 }
 
 function render(data, delivered) {
-  // Сначала карточки с фото подопечных; внутри групп — меньше доехавших посылок.
+  // Сначала более доступная по цене первая позиция, при равенстве — прежний порядок.
   const counts = {};
   delivered.forEach(d => { counts[d.shelter] = (counts[d.shelter] || 0) + (d.parcels || 1); });
   const hasPhotos = s => (s.animals || []).some(animal => animal.type === 'photo' && animal.src);
-  const shelters = data.shelters.map((s, i) => ({ s, i })).sort((a, b) =>
+  const firstPrice = s => s.items.filter(isOpen).slice(0, VISIBLE).find(it => it.price !== null)?.price ?? Infinity;
+  const shelters = data.shelters.map((s, i) => ({ s, i, price: firstPrice(s) })).sort((a, b) =>
+    a.price - b.price ||
     Number(hasPhotos(b.s)) - Number(hasPhotos(a.s)) ||
     (counts[a.s.slug] || 0) - (counts[b.s.slug] || 0) || a.i - b.i
   ).map(x => x.s);
