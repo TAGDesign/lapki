@@ -192,7 +192,9 @@ const closedThisWeek = it => !isOpen(it) && (!it.closed_at || Date.now() - new D
 function position(it, shelter, opts = {}) {
   const pvz = (shelter.pvz || []).find(p => p.platform === it.platform);
   const addr = pvz && pvz.address ? pvz.address : '';
-  const buy = opts.buy === false ? '' :
+  const unavailable = it.price === null;
+  const buy = opts.buy === false ? '' : unavailable ?
+    '<span class="muted">Временно нет в наличии</span>' :
     `<a class="buy" href="${esc(outLink(it.url, shelter.slug, 'buy'))}" target="_blank" rel="noopener" data-track="buy" data-slug="${shelter.slug}" data-addr="${esc(addr)}" data-platform="${PLATFORM_ON[it.platform] || ''}" aria-label="Купить: ${esc(it.title)} для ${esc(shelter.name)}, ${formatPrice(it.price)} на ${PLATFORM_ON[it.platform] || ''}. Откроется в новой вкладке">Купить на ${PLATFORM_ON[it.platform] || ''}<small>за ${formatPrice(it.price)}</small></a>`;
   const note = opts.noteOverride || it.note;
   return `<div class="pos${opts.extra ? ' extra' : ''}${opts.buy === false ? ' nobuy' : ''}">`
@@ -289,9 +291,9 @@ function render(data, delivered) {
 
   // карточка первого экрана и «от N ₽»
   const allOpen = shelters.flatMap(s => s.items.filter(isOpen).slice(0, VISIBLE).map(it => ({ it, s })));
+  const available = allOpen.filter(({ it }) => it.price !== null);
   // карточка первого экрана: первая открытая позиция первого получателя
-  const firstShelter = shelters.find(s => s.items.some(isOpen));
-  const hero = firstShelter ? { s: firstShelter, it: firstShelter.items.find(isOpen) } : null;
+  const hero = available[0];
   const need = document.getElementById('hero-need');
   if (hero) {
     need.href = '#' + hero.s.slug;
@@ -305,8 +307,8 @@ function render(data, delivered) {
     revealNeed();
   }
   if (!hero) need.hidden = true;
-  if (allOpen.length) {
-    const min = Math.min(...allOpen.map(x => x.it.price));
+  if (available.length) {
+    const min = Math.min(...available.map(x => x.it.price));
     document.getElementById('min-price').textContent = ' · от ' + formatPrice(min);
   }
 
