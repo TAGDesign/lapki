@@ -7,7 +7,7 @@
       "name": "Приют Некрасовка",
       "tab": "Приют Некрасовка",
       "who": "2700 собак · 350 кошек",
-      "updated": "2026-12-18",
+      "updated": "2026-12-24",
       "links": [
         {
           "label": "Сайт приюта",
@@ -35,7 +35,7 @@
           "title": "Зоогурман, консервы для собак, 850 г",
           "note": "одна банка — влажный корм собакам",
           "category": "food",
-          "price": 331,
+          "price": 321,
           "platform": "wb",
           "url": "https://www.wildberries.ru/catalog/431170565/detail.aspx",
           "type": "constant"
@@ -44,7 +44,7 @@
           "title": "Felix Природа вкуса, курица, 75 г × 26",
           "note": "влажный корм кошкам",
           "category": "food",
-          "price": 1006,
+          "price": 955,
           "platform": "wb",
           "url": "https://www.wildberries.ru/catalog/277378155/detail.aspx",
           "type": "constant"
@@ -53,7 +53,7 @@
           "title": "Зоогурман Big Dog, консервы 850 г × 6",
           "note": "собакам средних и крупных пород",
           "category": "food",
-          "price": 1422,
+          "price": 1364,
           "platform": "wb",
           "url": "https://www.wildberries.ru/catalog/270965608/detail.aspx",
           "type": "constant"
@@ -84,7 +84,7 @@
       "name": "Приют Печатники",
       "tab": "Приют Печатники",
       "who": "2000 собак · 90 кошек",
-      "updated": "2026-12-18",
+      "updated": "2026-12-24",
       "links": [
         {
           "label": "Сайт волонтёров приюта",
@@ -111,7 +111,7 @@
           "title": "Brit Premium by Nature, консервы для собак, говядина и рис, 850 г",
           "note": "одна банка — влажный корм собакам",
           "category": "food",
-          "price": 572,
+          "price": null,
           "platform": "wb",
           "url": "https://www.wildberries.ru/catalog/224134365/detail.aspx",
           "type": "constant"
@@ -120,7 +120,7 @@
           "title": "Ем без проблем, консервы для собак с ягнёнком 850 г × 6",
           "note": "влажный корм собакам",
           "category": "food",
-          "price": 1995,
+          "price": 1983,
           "platform": "wb",
           "url": "https://www.wildberries.ru/catalog/910284193/detail.aspx",
           "type": "count",
@@ -132,7 +132,7 @@
           "title": "Brit Premium для котят с кроликом, паучи 85 г × 14",
           "note": "влажный корм котятам",
           "category": "food",
-          "price": 1094,
+          "price": 1050,
           "platform": "wb",
           "url": "https://www.wildberries.ru/catalog/101708572/detail.aspx",
           "type": "count",
@@ -150,7 +150,7 @@
       "name": "Приют Бирюлёво",
       "tab": "Приют Бирюлёво",
       "who": "2200 собак · 300 кошек",
-      "updated": "2026-12-18",
+      "updated": "2026-12-24",
       "links": [
         {
           "label": "Сайт приюта",
@@ -189,7 +189,7 @@
           "title": "Brit Premium, паштет для собак, говядина и сердце, 850 г",
           "note": "влажный корм собакам, одна банка",
           "category": "food",
-          "price": 266,
+          "price": 775,
           "platform": "wb",
           "url": "https://www.wildberries.ru/catalog/390693802/detail.aspx?size=566458260",
           "type": "constant"
@@ -243,7 +243,7 @@
           "title": "Brit Premium by Nature, консервы для собак, говядина и рис, 850 г",
           "note": "влажный корм собакам, одна банка",
           "category": "food",
-          "price": 572,
+          "price": null,
           "platform": "wb",
           "url": "https://www.wildberries.ru/catalog/224134365/detail.aspx",
           "type": "constant"
@@ -252,7 +252,7 @@
           "title": "Зоогурман, консервы для собак, 850 г",
           "note": "одна банка — влажный корм собакам",
           "category": "food",
-          "price": 331,
+          "price": 321,
           "platform": "wb",
           "url": "https://www.wildberries.ru/catalog/431170565/detail.aspx",
           "type": "constant"
@@ -261,7 +261,7 @@
           "title": "Лёгкое говяжье сушёное, TastyPaws, 200 г",
           "note": "лакомство собакам",
           "category": "food",
-          "price": 579,
+          "price": 551,
           "platform": "wb",
           "url": "https://www.wildberries.ru/catalog/240373076/detail.aspx",
           "type": "constant"
@@ -270,7 +270,7 @@
           "title": "Felix Природа вкуса, курица, 75 г × 26",
           "note": "влажный корм кошкам",
           "category": "food",
-          "price": 1006,
+          "price": 955,
           "platform": "wb",
           "url": "https://www.wildberries.ru/catalog/277378155/detail.aspx",
           "type": "constant"
@@ -288,7 +288,7 @@
           "title": "Пенка Seni Care для лежачих, 500 мл",
           "note": "мыть лежачих животных",
           "category": "hygiene",
-          "price": 1198,
+          "price": 1142,
           "platform": "wb",
           "url": "https://www.wildberries.ru/catalog/781721332/detail.aspx",
           "type": "constant"
@@ -303,7 +303,7 @@
       "name": "АНО «Лефедун»",
       "tab": "АНО «Лефедун»",
       "who": "волонтёры Орехово · 6 тонн корма за август",
-      "updated": "2026-12-18",
+      "updated": "2026-12-24",
       "links": [
         {
           "label": "ВКонтакте",
@@ -334,7 +334,7 @@
           "title": "Award Urinary для кошек, курица, 1,5 кг",
           "note": "стерилизованным кошкам, профилактика МКБ",
           "category": "food",
-          "price": 1303,
+          "price": 1259,
           "platform": "wb",
           "url": "https://www.wildberries.ru/catalog/231853861/detail.aspx",
           "type": "constant"
@@ -359,7 +359,7 @@
       "type": "АНО «Центр помощи бездомным животным» · Наро-Фоминск",
       "name_in_header": true,
       "organization_genitive": "Центра",
-      "updated": "2026-12-18",
+      "updated": "2026-12-24",
       "links": [
         {
           "label": "Сайт Центра",
@@ -389,7 +389,7 @@
           "title": "Нитриловые медицинские перчатки CRYSTAL PRO, M, 50 шт. (25 пар)",
           "note": "Нужно 3 упаковки · цена за упаковку",
           "category": "hygiene",
-          "price": 877,
+          "price": 866,
           "url": "https://www.ozon.ru/product/perchatki-nitrilovye-osobo-prochnye-crystal-pro-m-50-sht-1125964860/",
           "platform": "ozon",
           "type": "count",
@@ -401,7 +401,7 @@
           "title": "Felix «Аппетитные кусочки. Двойная Вкуснятина», говядина и домашняя птица в желе, 26 × 75 г",
           "note": "Нужна 1 упаковка · цена за упаковку",
           "category": "food",
-          "price": 719,
+          "price": null,
           "url": "https://www.ozon.ru/product/vlazhnyy-korm-dlya-koshek-felix-appetitnye-kusochki-dvoynaya-vkusnyatina-govyadina-i-domashnyaya-714959052/",
           "platform": "ozon",
           "type": "count",
@@ -504,13 +504,13 @@
           "address": "Москва, Енисейская ул., 9А"
         }
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-24",
       "items": [
         {
           "title": "Одноразовые перчатки, M, 100 шт. (50 пар)",
           "note": "нужен размер M · фирма любая",
           "category": "hygiene",
-          "price": 510,
+          "price": 509,
           "platform": "ozon",
           "url": "https://www.ozon.ru/product/4435144020/",
           "type": "constant"
@@ -519,7 +519,7 @@
           "title": "Farmina Vet Life Dog Renal, консервы для собак",
           "note": "одна банка — диетический корм при заболеваниях почек",
           "category": "food",
-          "price": 517,
+          "price": 774,
           "platform": "wb",
           "url": "https://www.wildberries.ru/catalog/300564966/detail.aspx",
           "type": "constant"
@@ -528,7 +528,7 @@
           "title": "DOG LUNCH, консервы для собак, говядина с рубцом и печенью, 410 г × 6",
           "note": "обычный влажный корм · цена за 6 банок",
           "category": "food",
-          "price": 2184,
+          "price": 2314,
           "platform": "ozon",
           "url": "https://www.ozon.ru/product/dog-lunch-konservy-dlya-sobak-govyadina-s-rubtsom-i-pechenyu-410g-6-sht-3536413179/",
           "type": "constant"
@@ -616,13 +616,13 @@
           "address": "Москва, ул. Лухмановская, 24"
         }
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-24",
       "items": [
         {
           "title": "Ем без проблем, консервы для собак с ягнёнком и потрошками, 850 г × 6",
           "note": "можно любой вкус · цена за 6 банок",
           "category": "food",
-          "price": 1664,
+          "price": 1631,
           "platform": "ozon",
           "url": "https://www.ozon.ru/product/3542200697/",
           "type": "constant"
@@ -631,7 +631,7 @@
           "title": "Ем без проблем, консервы для собак с говядиной и печенью, 850 г × 6",
           "note": "можно любой вкус · цена за 6 банок",
           "category": "food",
-          "price": 1664,
+          "price": 1631,
           "platform": "ozon",
           "url": "https://www.ozon.ru/product/3542007314/",
           "type": "constant"
@@ -640,7 +640,7 @@
           "title": "Поводок Magway, прорезиненный, 5 м × 18 мм",
           "note": "для средних и крупных собак",
           "category": "other",
-          "price": 1344,
+          "price": 1264,
           "platform": "ozon",
           "url": "https://www.ozon.ru/product/1625588432/",
           "type": "constant"
